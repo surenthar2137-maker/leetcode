@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0441-arranging-coins](https://github.com/surenthar2137-maker/leetcode/tree/master/0441-arranging-coins) |
 | [0504-base-7](https://github.com/surenthar2137-maker/leetcode/tree/master/0504-base-7) |
 | [1323-maximum-69-number](https://github.com/surenthar2137-maker/leetcode/tree/master/1323-maximum-69-number) |
 ## Greedy
@@ -14,4 +15,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0504-base-7](https://github.com/surenthar2137-maker/leetcode/tree/master/0504-base-7) |
+## Binary Search
+|  |
+| ------- |
+| [0441-arranging-coins](https://github.com/surenthar2137-maker/leetcode/tree/master/0441-arranging-coins) |
 <!---LeetCode Topics End-->
