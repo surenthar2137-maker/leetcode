@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0345-reverse-vowels-of-a-string](https://github.com/surenthar2137-maker/leetcode/tree/master/0345-reverse-vowels-of-a-string) |
+| [0383-ransom-note](https://github.com/surenthar2137-maker/leetcode/tree/master/0383-ransom-note) |
 | [0412-fizz-buzz](https://github.com/surenthar2137-maker/leetcode/tree/master/0412-fizz-buzz) |
 | [0504-base-7](https://github.com/surenthar2137-maker/leetcode/tree/master/0504-base-7) |
 ## Binary Search
@@ -41,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/surenthar2137-maker/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/surenthar2137-maker/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0383-ransom-note](https://github.com/surenthar2137-maker/leetcode/tree/master/0383-ransom-note) |
 ## Two Pointers
 |  |
 | ------- |
@@ -64,4 +66,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0342-power-of-four](https://github.com/surenthar2137-maker/leetcode/tree/master/0342-power-of-four) |
+## Counting
+|  |
+| ------- |
+| [0383-ransom-note](https://github.com/surenthar2137-maker/leetcode/tree/master/0383-ransom-note) |
 <!---LeetCode Topics End-->
