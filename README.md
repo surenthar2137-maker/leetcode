@@ -20,9 +20,26 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0349-intersection-of-two-arrays](https://github.com/surenthar2137-maker/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0441-arranging-coins](https://github.com/surenthar2137-maker/leetcode/tree/master/0441-arranging-coins) |
 ## Simulation
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/surenthar2137-maker/leetcode/tree/master/0412-fizz-buzz) |
+## Array
+|  |
+| ------- |
+| [0349-intersection-of-two-arrays](https://github.com/surenthar2137-maker/leetcode/tree/master/0349-intersection-of-two-arrays) |
+## Hash Table
+|  |
+| ------- |
+| [0349-intersection-of-two-arrays](https://github.com/surenthar2137-maker/leetcode/tree/master/0349-intersection-of-two-arrays) |
+## Two Pointers
+|  |
+| ------- |
+| [0349-intersection-of-two-arrays](https://github.com/surenthar2137-maker/leetcode/tree/master/0349-intersection-of-two-arrays) |
+## Sorting
+|  |
+| ------- |
+| [0349-intersection-of-two-arrays](https://github.com/surenthar2137-maker/leetcode/tree/master/0349-intersection-of-two-arrays) |
 <!---LeetCode Topics End-->
