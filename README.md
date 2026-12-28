@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/surenthar2137-maker/leetcode/tree/master/0412-fizz-buzz) |
 | [0500-keyboard-row](https://github.com/surenthar2137-maker/leetcode/tree/master/0500-keyboard-row) |
 | [0504-base-7](https://github.com/surenthar2137-maker/leetcode/tree/master/0504-base-7) |
+| [0520-detect-capital](https://github.com/surenthar2137-maker/leetcode/tree/master/0520-detect-capital) |
 ## Binary Search
 |  |
 | ------- |
