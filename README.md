@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/surenthar2137-maker/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0414-third-maximum-number](https://github.com/surenthar2137-maker/leetcode/tree/master/0414-third-maximum-number) |
 | [0500-keyboard-row](https://github.com/surenthar2137-maker/leetcode/tree/master/0500-keyboard-row) |
+| [1672-richest-customer-wealth](https://github.com/surenthar2137-maker/leetcode/tree/master/1672-richest-customer-wealth) |
 ## Hash Table
 |  |
 | ------- |
@@ -81,4 +82,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/surenthar2137-maker/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+## Matrix
+|  |
+| ------- |
+| [1672-richest-customer-wealth](https://github.com/surenthar2137-maker/leetcode/tree/master/1672-richest-customer-wealth) |
 <!---LeetCode Topics End-->
