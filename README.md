@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0500-keyboard-row](https://github.com/surenthar2137-maker/leetcode/tree/master/0500-keyboard-row) |
 | [0504-base-7](https://github.com/surenthar2137-maker/leetcode/tree/master/0504-base-7) |
 | [0520-detect-capital](https://github.com/surenthar2137-maker/leetcode/tree/master/0520-detect-capital) |
+| [0796-rotate-string](https://github.com/surenthar2137-maker/leetcode/tree/master/0796-rotate-string) |
 ## Binary Search
 |  |
 | ------- |
@@ -86,4 +87,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1672-richest-customer-wealth](https://github.com/surenthar2137-maker/leetcode/tree/master/1672-richest-customer-wealth) |
+## String Matching
+|  |
+| ------- |
+| [0796-rotate-string](https://github.com/surenthar2137-maker/leetcode/tree/master/0796-rotate-string) |
 <!---LeetCode Topics End-->
